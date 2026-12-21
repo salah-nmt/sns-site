@@ -3,16 +3,7 @@
   doc.classList.add('js');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Thermal progress line in the nav: cold at the top, hot at the bottom.
-  const fill = document.querySelector('.thermo__fill');
-  const onScroll = () => {
-    const max = doc.scrollHeight - innerHeight;
-    if (fill) fill.style.setProperty('--p', max > 0 ? (scrollY / max).toFixed(4) : 0);
-  };
-  addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  // Reveal sections and draw the flow line once they enter the screen.
+  // Reveal sections once they enter the screen.
   const targets = document.querySelectorAll('.head, .card, .svc, .fit__col, .steps li, .faq details, .pains, .stat');
   targets.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver(entries => {
@@ -23,11 +14,6 @@
     });
   }, { rootMargin: '0px 0px -8% 0px' });
   targets.forEach(el => io.observe(el));
-
-  const flow = document.querySelector('.flow');
-  if (flow) new IntersectionObserver((es, o) => {
-    if (es[0].isIntersecting) { flow.classList.add('is-on'); o.disconnect(); }
-  }, { threshold: .35 }).observe(flow);
 
   // Chapters for the unedited recording.
   const v = document.getElementById('proofVideo');
