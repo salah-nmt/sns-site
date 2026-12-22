@@ -121,7 +121,7 @@
     var box = document.getElementById('cal');
     var url = box && box.getAttribute('data-booking');
     if (!url) return;
-    var src = url + (url.indexOf('?') > -1 ? '&' : '?') + 'gv=true';
+    var src = url + (url.indexOf('?') > -1 ? '&' : '?') + 'gv=true&hl=en';
     box.innerHTML = '<iframe title="Book a strategy call" loading="eager" src="' + src + '"></iframe>';
   })();
 </script>
