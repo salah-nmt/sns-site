@@ -3,6 +3,7 @@
 (() => {
   const PIXEL_ID = '3855330494623551';
   const KEY = 'sns-consent';
+  const NL = document.documentElement.lang === 'nl';
   let choice = null;
   try { choice = localStorage.getItem(KEY); } catch (e) {}
 
@@ -15,7 +16,7 @@
     document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', PIXEL_ID);
     fbq('track', 'PageView');
-    if (location.pathname.indexOf('/call') === 0) fbq('track', 'ViewContent', { content_name: 'Strategy call booking page' });
+    if (/^\/(call|gesprek)/.test(location.pathname)) fbq('track', 'ViewContent', { content_name: 'Strategy call booking page' });
   };
 
   // A WhatsApp or email click counts as Contact (only if the pixel is on).
@@ -25,7 +26,7 @@
     const h = a.getAttribute('href');
     if (h.indexOf('wa.me/') > -1) fbq('track', 'Contact', { content_name: 'WhatsApp' });
     else if (h.indexOf('mailto:') === 0) fbq('track', 'Contact', { content_name: 'Email' });
-    else if (/\/call\/?$/.test(a.pathname || '') && location.pathname.indexOf('/call') !== 0) fbq('trackCustom', 'BookCallClick');
+    else if (/^\/(call|gesprek)\/?$/.test(a.pathname || '') && !/^\/(call|gesprek)/.test(location.pathname)) fbq('trackCustom', 'BookCallClick');
   }, true);
 
   const save = v => { try { localStorage.setItem(KEY, v); } catch (e) {} };
@@ -49,12 +50,13 @@
   const bar = document.createElement('div');
   bar.className = 'consent';
   bar.setAttribute('role', 'dialog');
-  bar.setAttribute('aria-label', 'Measurement consent');
+  bar.setAttribute('aria-label', NL ? 'Toestemming voor meten' : 'Measurement consent');
   bar.innerHTML =
-    '<p>We use a Meta pixel to see which of our ads bring people here. It only runs if you say yes. ' +
-    '<a href="/privacy/">Privacy</a></p>' +
-    '<div class="consent__btns"><button type="button" data-c="no">No thanks</button>' +
-    '<button type="button" data-c="yes" class="consent__yes">Accept</button></div>';
+    (NL
+      ? '<p>Mogen we met een Meta-pixel meten welke advertentie je hier bracht? Hij draait alleen als je ja zegt. <a href="/privacy/">Privacy</a></p>'
+      : '<p>We use a Meta pixel to see which of our ads bring people here. It only runs if you say yes. <a href="/en/privacy/">Privacy</a></p>') +
+    '<div class="consent__btns"><button type="button" data-c="no">' + (NL ? 'Liever niet' : 'No thanks') + '</button>' +
+    '<button type="button" data-c="yes" class="consent__yes">' + (NL ? 'Ja, prima' : 'Accept') + '</button></div>';
   bar.addEventListener('click', e => {
     const c = e.target.getAttribute && e.target.getAttribute('data-c');
     if (!c) return;
