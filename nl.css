@@ -107,7 +107,6 @@
   .nl .hero .lede{margin-bottom:22px;line-height:1.45}
   .nl .final .display{font-size:clamp(50px,15vw,74px)}
   .nl .book .display{font-size:clamp(42px,12.6vw,62px)}
-  .card--b{display:none}
   .nl .exhibits,.nl .calc,.nl .run,.nl .fit,.nl .guarantee,.nl .knop{padding-block:52px}
   .nl .how,.nl .faq{padding-block:20px 52px}
   .nl .head{margin-bottom:26px}
