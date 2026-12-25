@@ -1,0 +1,143 @@
+/* Dutch pages only (body.nl): the harder look of the December 2026 ads. Loaded after site.css. */
+.nl{--amber:#ffab2e}
+.nl .btn--small{white-space:nowrap}
+.nl .nav__in{gap:16px}
+.nl .display,.nl .h2{font-stretch:74%;font-weight:900;text-transform:uppercase;letter-spacing:-.008em;line-height:.93;text-wrap:balance}
+.nl .display{font-size:clamp(56px,5.5vw,88px)}
+.nl .hero__grid{grid-template-columns:1.16fr .84fr}
+.nl .display em{font-weight:900}
+.nl .h2{font-size:clamp(44px,5.7vw,84px);max-width:15ch;margin-bottom:22px}
+.nl .display--md{font-size:clamp(50px,6.4vw,96px)}
+.nl .exhibits{padding-top:clamp(56px,7vw,100px)}
+.nl .exhibits .label,.nl .calc .label,.nl .guarantee .label,.nl .how .label,.nl .faq .label,.nl .fit .label{display:none}
+
+/* hero */
+.nl .hero{padding-top:clamp(32px,4.4vw,64px)}
+.nl .hero .label{font:600 16px/1.35 var(--wide);letter-spacing:0;text-transform:none;color:var(--amber);margin-bottom:14px}
+.nl .hero .lede{font-size:clamp(18px,1.45vw,21px)}
+.nl .hero .btn{font-size:18px;padding:19px 26px}
+.belofte{display:block;margin-top:28px;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.18);max-width:34em;color:#d6dad2;text-decoration:none;font-size:16px;line-height:1.45}
+.belofte b{color:#fff;font-weight:750}
+.belofte span{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.nl .strip{border-bottom:0}
+.nl .stat__num{font-stretch:78%;font-weight:900;font-size:clamp(40px,4.3vw,62px);letter-spacing:-.01em}
+.nl .steps span{font-stretch:76%;-webkit-text-stroke:0;color:var(--ink)}
+.nl .steps li:last-child span{color:var(--ink)}
+
+/* the button */
+.knop{background:var(--amber);color:var(--ink);padding:clamp(60px,7.5vw,112px) 0}
+.nl .knop .h2{font-size:clamp(52px,8.2vw,124px);max-width:none}
+.knop__btn{position:relative;width:fit-content;max-width:100%;margin:clamp(40px,5vw,68px) 0 clamp(48px,5.4vw,74px) 18px;background:#1769d2;color:#fff;font-weight:750;font-size:clamp(23px,3.5vw,46px);line-height:1.1;padding:.75em 1.05em;border-radius:12px;box-shadow:0 .2em 0 #0d468f}
+.knop__btn span{position:relative;z-index:1;text-shadow:0 0 .3em #0d468f}
+.knop__btn svg{position:absolute;left:-18px;top:-26px;width:calc(100% + 36px);height:calc(100% + 60px);overflow:visible}
+.knop__btn path{stroke:#dc2a18;stroke-width:12;fill:none}
+.knop__lede{font-size:clamp(19px,1.8vw,25px);line-height:1.4;font-weight:550;max-width:36em;margin:0 0 clamp(36px,4vw,56px)}
+.duel{display:grid;grid-template-columns:1fr 1.15fr}
+.duel>div{padding:clamp(24px,3vw,42px)}
+.duel__a{background:#fff3dc}
+.duel__b{background:var(--ink);color:#fff}
+.duel h3{font-size:22px;margin-bottom:14px}
+.duel__b h3{color:var(--amber)}
+.duel ol{margin:0;padding:0;list-style:none}
+.duel li{padding:12px 0;border-top:1px solid rgba(16,24,27,.18);font-size:17px;line-height:1.45}
+.duel__b li{border-color:rgba(255,255,255,.18)}
+.duel__uit{margin:18px 0 0;font-stretch:78%;font-weight:900;font-size:clamp(32px,3.4vw,50px);line-height:1.05}
+.duel__a .duel__uit{color:#b8210f}
+.duel__b .duel__uit{color:var(--amber)}
+.duel__uit small{display:block;font-stretch:100%;font-weight:500;font-size:15px;line-height:1.5;color:#cfd3cc}
+.knop__eerlijk{margin:26px 0 0;max-width:46em;font-size:17px}
+
+/* calculator */
+.nl .calc__big{font-stretch:78%;font-weight:900;font-size:clamp(76px,9vw,136px);letter-spacing:-.02em;margin-bottom:14px}
+.nl .calc__out{border-radius:0}
+
+/* salesperson quits */
+.stopt{display:grid;grid-template-columns:1fr 1fr;background:var(--petrol);color:var(--on-dark)}
+.stopt__img,.final__img{margin:0;position:relative}
+.stopt__img{min-height:680px}
+.stopt__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.nl figcaption{position:absolute;right:10px;bottom:10px;font-size:12px;line-height:1;padding:5px 7px;background:rgba(0,0,0,.6);color:#ddd}
+.stopt__txt{padding:clamp(48px,6vw,96px) clamp(24px,5vw,84px);align-self:center;max-width:720px}
+.stopt__txt p{color:#d4d8d0;font-size:18px;margin:0 0 18px}
+.stopt__txt .stopt__chat{background:#fff;color:var(--ink);width:fit-content;max-width:100%;border-radius:4px 20px 20px 20px;padding:14px 20px;font-weight:600;font-size:20px;line-height:1.35;margin-bottom:28px}
+.stopt__chat span{display:block;font-size:14px;color:#9a5600;font-weight:700}
+.stopt__txt .btn{margin-top:12px}
+
+/* guarantee */
+.nl .guarantee{background:var(--amber)}
+.nl .guarantee__lede{color:var(--ink)}
+.nl .guarantee__card{border-radius:0;border-top:0}
+.nl .guarantee__lede{font-size:18px}
+
+/* what we do */
+.nl .run{background:var(--paper-2);padding:clamp(60px,7.5vw,108px) 0}
+.doen{margin:0;border-top:3px solid var(--ink)}
+.doen div{display:grid;grid-template-columns:minmax(180px,.55fr) 1.45fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.doen dt{font-stretch:80%;font-weight:850;font-size:clamp(25px,2.3vw,33px);line-height:1.1}
+.doen dd{margin:0;font-size:17.5px;color:var(--ink-2);max-width:40em}
+.doen__test{margin:28px 0 0;font-size:18px;max-width:44em}
+
+.nl .fit{background:var(--paper)}
+.fit__p{font-size:18px;color:var(--ink-2);max-width:30em;margin:0}
+.nl .how{padding-top:clamp(40px,5vw,72px)}
+
+/* final */
+.nl .final{padding:0;background:#0b1114}
+.nl .final__in{padding:clamp(72px,9vw,140px) 0;z-index:1}
+.nl .final .display{max-width:11ch}
+.nl .final .lede{max-width:28em;color:#d4d8d0}
+.nl .final .label{display:none}
+.final__img{position:absolute;inset:0 0 0 46%}
+.final__img img{width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+.final__img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1114 0%,rgba(11,17,20,.35) 45%,rgba(11,17,20,0) 100%)}
+.final__img figcaption{z-index:1}
+
+/* mobile action bar */
+.balk{display:none}
+@media (max-width:1020px){
+  .nl .hero__grid{grid-template-columns:minmax(0,1fr)}
+  .stopt{grid-template-columns:1fr}
+  .stopt__img{min-height:0;height:min(110vw,620px)}
+}
+@media (max-width:720px){
+  .nl .hero .label{font-size:14.5px}
+  .nl .btn--small{padding:10px 13px}
+  .nl .hero__grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .nl .hero .display{font-size:clamp(34px,10.8vw,72px);margin-bottom:18px}
+  .nl .hero .lede{margin-bottom:22px;line-height:1.45}
+  .nl .final .display{font-size:clamp(50px,15vw,74px)}
+  .nl .book .display{font-size:clamp(42px,12.6vw,62px)}
+  .card--b{display:none}
+  .nl .exhibits,.nl .calc,.nl .run,.nl .fit,.nl .guarantee,.nl .knop{padding-block:52px}
+  .nl .how,.nl .faq{padding-block:20px 52px}
+  .nl .head{margin-bottom:26px}
+  .nl .fit__grid,.nl .faq__grid{gap:22px}
+  .nl .fit .h2,.nl .guarantee .h2{margin-bottom:14px}
+  .nl .h2{font-size:clamp(42px,12.4vw,60px)}
+  .nl .knop .h2{font-size:clamp(50px,15vw,72px)}
+  .nl .hero .btn{width:100%;justify-content:center}
+  .knop__btn{margin-left:10px;max-width:calc(100% - 20px);font-size:clamp(19px,6vw,26px)}
+  .knop__btn svg{left:-10px;width:calc(100% + 20px)}
+  .knop__btn path{stroke-width:9}
+  .duel{grid-template-columns:1fr}
+  .doen div{grid-template-columns:1fr;gap:4px}
+  .stopt__txt{padding:36px 18px 56px}
+  .nl .strip__grid{grid-template-columns:1fr 1fr;gap:26px 20px}
+  .nl .stat{padding:0;border:0}
+  .nl .stat__num{font-size:clamp(28px,8vw,36px);font-stretch:78%}
+  .nl .stat__what{font-size:15px}
+  .nl .chapters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .nl .chapters button{flex:none}
+  .final__img{position:relative;inset:auto;height:105vw}
+  .final__img::after{background:linear-gradient(180deg,rgba(11,17,20,0) 55%,#0b1114 100%)}
+  .nl .final__in{padding:12px 0 72px}
+  .nl .wa-float{display:none}
+  .nl .consent{padding:12px 14px;font-size:13.5px}
+  .nl .consent p{margin-bottom:8px}
+  .balk{position:fixed;inset:auto 0 0 0;z-index:54;display:grid;grid-template-columns:1.5fr 1fr;background:#0b1114;transform:translateY(110%);visibility:hidden;transition:transform .3s var(--ease),visibility .3s;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .balk.is-on{transform:none;visibility:visible}
+  .balk .btn{justify-content:center;padding:15px 8px;box-shadow:none}
+  .balk .btn::after{display:none}
+  .balk__wa{display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.4);border-radius:var(--r);color:#fff;font-weight:700;text-decoration:none}
+  .nl:has(.consent) .balk{visibility:hidden}
+}

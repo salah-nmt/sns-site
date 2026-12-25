@@ -64,19 +64,34 @@
     const out = n => calc.querySelector('[data-calc="' + n + '"]');
     const nl = n => n.toLocaleString('nl-BE', { maximumFractionDigits: 1 });
     const run = () => {
-      const visits = +f('visits').value, hours = +f('hours').value, yes = +f('yes').value;
+      const visits = +f('visits').value, hours = +f('hours').value, yes = +f('yes').value, rate = +f('rate').value;
       out('visits').textContent = visits;
       out('hours').textContent = nl(hours);
       out('yes').textContent = yes + ' op 10';
       const lost = Math.round(visits * 52 / 12 * (1 - yes / 10) * hours);
       const days = Math.round(lost / 8);
       out('lost').textContent = lost + ' uur';
+      out('rate').textContent = euro(rate);
+      out('cost').textContent = euro(lost * rate);
+      out('year').textContent = euro(lost * rate * 12);
       out('days').textContent = days === 1 ? '1 werkdag' : days + ' werkdagen';
       out('wa').href = WA + encodeURIComponent(
         'Hallo Salah, ik vulde de rekentool in: ' + visits + ' offertebezoeken per week, ' + nl(hours) +
-        ' uur per bezoek, ' + yes + ' op 10 zegt ja. Dat is ' + lost + ' uur per maand. Mijn website is: ');
+        ' uur per bezoek, ' + yes + ' op 10 zegt ja. Dat is ' + lost + ' uur per maand, of ' + euro(lost * rate) + '. Mijn website is: ');
     };
     calc.addEventListener('input', run);
     run();
+  }
+
+  /* ---------- mobile action bar: after the hero, not on top of the last call to action ---------- */
+  const balk = document.getElementById('balk');
+  const hero = document.querySelector('.hero'), slot = document.querySelector('.final');
+  if (balk && hero && slot) {
+    const seen = new Map();
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => seen.set(e.target, e.isIntersecting));
+      balk.classList.toggle('is-on', !seen.get(hero) && !seen.get(slot));
+    });
+    io.observe(hero); io.observe(slot);
   }
 })();
